@@ -1,7 +1,7 @@
 {
-  "name": "Fit & Mind",
+  "name": "Fit & Mind - GPverse",
   "short_name": "Fit & Mind",
-  "description": "Allenamento a corpo libero adattivo e meditazione quotidiana, per prenderti cura di corpo e mente.",
+  "description": "Allenamento a corpo libero adattivo e meditazione quotidiana, per prenderti cura di corpo e mente. Un progetto GPverse.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
